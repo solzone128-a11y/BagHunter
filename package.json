@@ -1,0 +1,15 @@
+{
+  "name": "baghunter",
+  "version": "1.0.0",
+  "description": "pump.fun GO bounty radar",
+  "scripts": {
+    "build": "node build-site.js",
+    "start": "node build-site.js && node server.js",
+    "scrape": "node scraper.js",
+    "analyze": "node analyze.js",
+    "all": "node scraper.js && node analyze.js && node build-site.js"
+  },
+  "dependencies": {
+    "playwright": "^1.44.0"
+  }
+}

@@ -1,0 +1,5 @@
+.vercel
+node_modules/
+bounties_raw.json
+bounties_ranked.json
+deploy.js
